@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "737474523838",
+    "project_id": "resqwheels-573db",
+    "storage_bucket": "resqwheels-573db.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:737474523838:android:05cc3a668a7e58b402a4ef",
+        "android_client_info": {
+          "package_name": "com.example.resqwheels"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFwMHYvZjnsD-pMl9v7HSDzEZR_4rW0iQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
